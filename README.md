@@ -1,6 +1,6 @@
 # Tales of the Abyss - Enhanced Widescreen
 
-**Version 1.0** · PS2 / PCSX2 · USA
+**Version 1.1** · PS2 / PCSX2 · USA
 
 An enhanced 16:9 widescreen patch for Tales of the Abyss, with targeted camera-framing improvements to reduce visible scene edges and graphical artifacts.
 
@@ -13,11 +13,19 @@ An enhanced 16:9 widescreen patch for Tales of the Abyss, with targeted camera-f
 - Targeted camera corrections at selected positions in Tartarus, Daath, Keterburg, Grand Chokmah, Belkend and other locations.
 - Tighter framing in selected doorways and corridors to keep scene edges out of view where possible.
 
+## What's new in v1.1
+
+- Improved camera framing in Akzeriuth Mine Shaft 14 on both track levels, including the switch, final bend and entrance.
+- Camera correction around the lower spiral staircase bend.
+- Fixed remaining scrollbar and title fragments when switching characters in the Status menu.
+
+[Full v1.1 changelog and test details](https://github.com/TalesOfManiac/Tales-of-the-Abyss-Widescreen/releases/tag/v1.1)
+
 ## Compatibility and installation
 
 For the original, unmodified North American PS2 edition in PCSX2. Serial **SLUS-21386**, game CRC **14FE77F7**.
 
-1. Close the game and back up your previous widescreen patch. Extract `SLUS-21386_14FE77F7_16x9.pnach` into the PCSX2 cheats folder.
+1. Close the game and back up your previous widescreen patch outside the cheats folder. Extract `SLUS-21386_14FE77F7_16x9.pnach` into the PCSX2 cheats folder.
 2. In the game's properties, enable cheats and select **Widescreen 16:9** under **Cheats**. Disable other widescreen codes for this game, including the built-in **Widescreen 16:9** entry under **Patches**.
 3. Set the aspect ratio to 16:9, restart the game and load an ordinary in-game save.
 
